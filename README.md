@@ -6,7 +6,7 @@
 
 ## Overview
 Joey jumps is a game made in collaboration with McCookie504, 433363, and izzycox where you play as a kangaroo jumping over cacti and collecting coins and powers on the way
-![Calculator2026](https://github.com/PAPASMURF2011/ProgrammingPortfolio2026-2027/blob/main/images/Screenshot2026-12-11at8.36.54AM.jpg?raw=true)
+![Calculator2026](https://github.com/PAPASMURF2011/ProgrammingPortfolio2026-2027/blob/main/images/Screenshot2026-12-11.jpg?raw=true)
 
 ### Calculator 2026
 
